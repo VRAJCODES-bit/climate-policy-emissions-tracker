@@ -1,0 +1,56 @@
+iso_code,region,policy_statement,ambition_score
+USA,North America,"The United States aims to achieve net-zero emissions economy-wide by no later than 2050, with a target to cut emissions 50-52% below 2005 levels by 2030.",4.0
+IND,Asia,"India aims to reduce the emissions intensity of its GDP by 45% by 2030 from 2005 levels, and achieve net-zero emissions by 2070.",4.0
+CHN,Asia,China aims to peak carbon emissions before 2030 and achieve carbon neutrality before 2060.,5.5
+DEU,Europe,"Germany aims for climate neutrality by 2045, with a target to cut emissions by at least 65% by 2030 compared to 1990 levels.",1.75
+GBR,Europe,"The United Kingdom is legally committed to net-zero emissions by 2050, with an interim target of a 68% reduction by 2030.",6.0
+BRA,South America,Brazil aims to reduce emissions by 50% by 2030 compared to 2005 levels and reach climate neutrality by 2050.,2.5
+JPN,Asia,"Japan aims to achieve carbon neutrality by 2050, with an interim target of a 46% reduction in emissions by 2030 from 2013 levels.",5.5
+RUS,Europe,"Russia aims to achieve carbon neutrality by 2060, with emissions targets that allow continued growth before long-term reduction.",5.5
+AUS,Oceania,"Australia has legislated a target of net-zero emissions by 2050, with a 43% reduction below 2005 levels by 2030.",4.0
+CAN,North America,"Canada is legally committed to net-zero emissions by 2050, with an interim target to cut emissions 40-45% below 2005 levels by 2030.",6.0
+ZAF,Africa,"South Africa aims to peak emissions between 2020 and 2025, plateau, then decline towards a net-zero target by 2050.",4.0
+IDN,Asia,"Indonesia aims to achieve net-zero emissions by 2060 or sooner, with an unconditional target to reduce emissions by 31.89% by 2030.",4.0
+SAU,Middle East,"Saudi Arabia aims to achieve net-zero emissions by 2060 through its circular carbon economy approach, while maintaining oil exports.",4.0
+BGD,Asia,"Bangladesh, among the most climate-vulnerable nations, aims to reduce emissions by 21.85% by 2030 conditional on international support.",3.12
+MDV,Asia,"The Maldives, an island nation highly vulnerable to sea-level rise, aims to achieve net-zero emissions by 2030, one of the most ambitious targets globally.",4.16
+FRA,Europe,"France aims for carbon neutrality by 2050, with a binding EU-aligned target of at least 55% emissions reduction by 2030 from 1990 levels.",4.75
+ITA,Europe,"Italy is bound by EU climate law to reach net-zero by 2050, targeting a 55% emissions cut by 2030 compared to 1990 levels.",4.0
+ESP,Europe,"Spain aims for climate neutrality by 2050, with an interim target to cut emissions by 23% by 2030 compared to 1990 levels.",2.5
+MEX,North America,"Mexico aims to reduce emissions by 35% by 2030 compared to a business-as-usual scenario, with a longer-term net-zero ambition.",4.0
+ARG,South America,"Argentina aims to not exceed 349 million tonnes of CO2 equivalent by 2030, without a firm net-zero target date set.",3.5
+NGA,Africa,"Nigeria aims to achieve net-zero emissions by 2060, with a conditional 47% emissions reduction target by 2030.",4.0
+EGY,Middle East,"Egypt aims to reduce emissions intensity across key sectors, without a firm economy-wide net-zero target date set.",3.75
+TUR,Middle East,"Turkey aims to achieve net-zero emissions by 2053, with peak emissions targeted before 2038.",4.0
+KOR,Asia,"South Korea is legally committed to carbon neutrality by 2050, with a target to cut emissions 40% below 2018 levels by 2030.",7.5
+VNM,Asia,"Vietnam aims to achieve net-zero emissions by 2050, with support from international climate finance partnerships.",4.0
+PAK,Asia,"Pakistan, highly vulnerable to climate impacts, aims to reduce emissions by 50% by 2030, largely conditional on international funding.",2.26
+KEN,Africa,"Kenya aims to reduce emissions by 32% by 2030 compared to business-as-usual, with strong reliance on renewable energy expansion.",3.58
+NLD,Europe,"The Netherlands is bound by EU climate law to reach net-zero by 2050, with a national target of 55% reduction by 2030.",4.0
+POL,Europe,"Poland remains heavily reliant on coal, with EU-aligned targets but domestic resistance to faster phase-out timelines.",2.25
+NOR,Europe,"Norway aims to become a low-emission society by 2050, with an ambitious target to cut emissions by 55% by 2030 from 1990 levels.",3.12
+ETH,Africa,"Ethiopia aims to build a green, climate-resilient economy, targeting net-zero emissions by 2050 conditional on international support.",3.75
+PHL,Asia,"The Philippines, highly exposed to typhoons and sea-level rise, aims to reduce emissions by 75% by 2030, mostly conditional on climate finance.",3.33
+THA,Asia,Thailand aims to achieve carbon neutrality by 2050 and net-zero greenhouse gas emissions by 2065.,7.0
+SWE,Europe,"Sweden aims to achieve net-zero emissions by 2045, five years ahead of the EU-wide 2050 target, with strong renewable energy reliance.",5.08
+UKR,Europe,"Ukraine aims to reduce emissions by 65% by 2030 compared to 1990 levels, though the war has disrupted implementation.",2.5
+IRN,Middle East,"Iran has not submitted binding net-zero commitments, with climate action largely conditional on sanctions relief.",4.39
+IRQ,Middle East,Iraq aims to reduce emissions by 1-2% unconditionally and up to 15% with international support by 2030.,2.5
+ARE,Middle East,"The United Arab Emirates aims to achieve net-zero emissions by 2050, becoming the first Gulf state to set such a target.",4.58
+QAT,Middle East,"Qatar aims to reduce emissions by 25% by 2030, largely through carbon capture in its LNG operations.",3.04
+ISR,Middle East,"Israel aims to reduce emissions by 27% by 2030 compared to 2015 levels, with a longer-term net-zero target by 2050.",4.0
+MYS,Asia,"Malaysia aims to achieve net-zero emissions as early as 2050, conditional on access to international climate finance.",4.12
+SGP,Asia,"Singapore aims to achieve net-zero emissions by 2050, with a carbon tax as a central policy tool.",4.0
+NZL,Oceania,New Zealand is legally committed to net-zero emissions by 2050 for all gases except biogenic methane.,5.92
+CHL,South America,"Chile aims to achieve carbon neutrality by 2050, with a legally binding framework climate law.",6.0
+COL,South America,Colombia aims to reduce emissions by 51% by 2030 compared to a business-as-usual scenario.,2.5
+PER,South America,"Peru aims to reduce emissions by 40% by 2030, partly conditional on international financial support.",2.5
+MAR,Africa,"Morocco aims to reduce emissions by 45.5% by 2030, with strong investment in solar and wind capacity.",3.58
+DZA,Africa,Algeria aims to reduce emissions by 7% unconditionally and up to 22% with international support by 2030.,2.5
+GHA,Africa,"Ghana aims to reduce emissions by 64% by 2030 compared to business-as-usual, mostly conditional on climate finance.",3.75
+TZA,Africa,Tanzania aims to reduce emissions economy-wide by 10-20% by 2030 compared to business-as-usual levels.,2.5
+UGA,Africa,"Uganda aims to reduce emissions by 24.7% by 2030, focused on energy, forestry, and agriculture sectors.",2.5
+MMR,Asia,"Myanmar aims to reduce emissions conditionally by up to 24.7% by 2030, dependent on international support.",2.5
+LKA,Asia,"Sri Lanka aims to reduce emissions by 14.5% by 2030, with a longer-term carbon neutrality target by 2050.",5.5
+NPL,Asia,"Nepal aims to achieve net-zero emissions by 2045, ahead of most global targets, citing acute Himalayan climate vulnerability.",4.92
+KAZ,Asia,"Kazakhstan aims to achieve carbon neutrality by 2060, while remaining a major fossil fuel exporter.",5.66

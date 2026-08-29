@@ -5,3 +5,4 @@ nltk
 textblob
 matplotlib
 python-dotenv
+scikit-learn
