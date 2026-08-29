@@ -31,22 +31,13 @@ Sentiment/keyword-based NLP is a simplification — a country can *sound* ambiti
 climate-policy-emissions-tracker/
 
 ├── data/ # Raw + processed datasets
-
 ├── src/
-
-│ ├── fetch_emissions_data.py # Pulls CO2 + sector data from Our World in Data
-
+│ ├── fetch_emissions_data.py # Pulls CO2 + sector data from Our World in Dat
 │ ├── policy_data.py # Curated policy statements, regions, NLP ambition scoring
-
-
 │ └── nlp_classifier.py # TF-IDF + Logistic Regression ambition tier classifier
-
-├── app/
-
+|─ app/
 │ └── dashboard.py # Streamlit dashboard
-
 ├── notebooks/ # Exploratory analysis
-
 └── requirements.txt
 
 ## 🚀 Running it locally
