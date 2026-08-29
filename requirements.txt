@@ -1,0 +1,7 @@
+pandas
+requests
+streamlit
+nltk
+textblob
+matplotlib
+python-dotenv
